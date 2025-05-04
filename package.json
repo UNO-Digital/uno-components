@@ -33,7 +33,7 @@
     "core-js": "3.20.2",
     "lodash": "4.17.21",
     "marked": "15.0.0",
-    "moment": "2.29.3",
+    "moment": "2.29.4",
     "ng2-completer": "3.0.3",
     "ngx-markdown": "17.2.0",
     "rxjs": "7.8.1",
