@@ -31,7 +31,7 @@
     "@ngx-translate/core": "16.0.4",
     "@ngx-translate/http-loader": "16.0.1",
     "core-js": "3.20.2",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "marked": "15.0.0",
     "moment": "2.29.3",
     "ng2-completer": "3.0.3",
